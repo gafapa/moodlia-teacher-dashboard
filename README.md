@@ -59,7 +59,7 @@ Moodle requests run directly in the browser. The Moodle URL persists locally; th
 
 Build the repository documentation portal with `python tools/build-project-page.py`. Its status comes from this README; purpose and first steps are maintained in `docs/project-page.json`. The `pages.yml` workflow publishes the portal without deploying the application or changing `moodlia.com`.
 
-A compact view of courses, deadlines and resources; [Analyzer Web](https://github.com/gafapa/moodlia-analyzer-web) offers deeper course and student analysis.
+A compact view of courses, deadlines and resources; [MoodlIA Analyzer](https://github.com/gafapa/moodlia-analyzer) offers deeper course and student analysis.
 
 - [Source code](https://github.com/gafapa/moodlia-teacher-dashboard)
 - [Issue tracker](https://github.com/gafapa/moodlia-teacher-dashboard/issues)
